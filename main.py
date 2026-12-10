@@ -21,7 +21,7 @@ RECIPE = """Baccarat Rouge 540 at home \u2014 inspired-by EDP, 30 ml, 20%.
 
 Buy from a perfumery supplier (e.g. Perfumer's Apprentice): perfumer's alcohol, ambroxan, cedarwood Virginia, jasmine absolute, fir balsam absolute, saffron absolute, oakmoss absolute, ethyl maltol. First make each a 10% dilution: 1 part material, 9 parts alcohol.
 
-Concentrate, 6 ml (120 drops), base first, top last: oakmoss 10% 6 drops (0.3 ml); fir balsam 10% 18 (0.9 ml); ambroxan 10% 36 (1.8 ml); cedarwood 24 (1.2 ml); ethyl maltol 10% 12 (0.6 ml) for the sugar cane sweetness; jasmine 10% 18 (0.9 ml); saffron 10% 6 (0.3 ml). Ambroxan is the spine: it stands in for the ambergris heart and the amberwood base. Oakmoss stays low (IFRA).
+Concentrate, 6 ml (120 drops), base first, top last: oakmoss 10% 6 drops (0.3 ml); fir balsam 10% 18 (0.9 ml); ambroxan 10% 36 (1.8 ml); cedarwood 10% 24 (1.2 ml); ethyl maltol 10% 12 (0.6 ml) for the sugar cane sweetness; jasmine 10% 18 (0.9 ml); saffron 10% 6 (0.3 ml). Ambroxan is the spine: it stands in for the ambergris heart and the amberwood base. Oakmoss stays low (IFRA).
 
 Swirl after each addition, then add 24 ml perfumer's alcohol. Macerate 4 weeks, cool and dark, gentle shake weekly. Wear 2 sprays on pulse points. Store upright, away from light and heat; use within 12 months. Judge at week 4: if saffron still shouts, rest one more week."""
 
